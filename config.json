@@ -1,6 +1,6 @@
 {
   "global": {
-    "lastUpdate": "2026-11-26"
+    "lastUpdate": "2026-12-08"
   },
   "categories": [
     {
@@ -45,8 +45,9 @@
     {
       "title": "EMBEDDED & IOT",
       "projects": [
-        {"name": "OpenTag-Gateway","description": "--------------------------------------------------------------------------------","state": {"url": "https://github.com/ondrahladik/OpenTag-Gateway","label": "OPENSOURCE","iconClass": "devicon-github-original"},"technologies": [{"className": "devicon-arduino-plain-wordmark colored"}],"since": 2026,"type": "embedded","active": false},
-        {"name": "OpenTag-nRF52811","description": "--------------------------------------------------------------------------------","state": {"url": "https://github.com/ondrahladik/OpenTag-nRF52811","label": "OPENSOURCE","iconClass": "devicon-github-original"},"technologies": [{"className": "devicon-c-plain-wordmark colored"},{"className": "devicon-cplusplus-plain-wordmark colored"}],"since": 2026,"type": "embedded","active": false},
+        {"name": "TankONO-Display","description": "LCD displej s ESP8266 zobrazuje aktuální ceny paliv z ceníku Tank ONO.","state": {"url": "https://github.com/ondrahladik/TankONO-Display","label": "OPENSOURCE","iconClass": "devicon-github-original"},"technologies": [{"className": "devicon-arduino-plain-wordmark colored"}],"since": 2026,"type": "embedded","active": true},
+        {"name": "OpenTag-Gateway","description": "Wi-Fi brána propojuje cenovky OpenTag se serverem a zajišťuje přenos dat.","state": {"url": "https://github.com/ondrahladik/OpenTag-Gateway","label": "OPENSOURCE","iconClass": "devicon-github-original"},"technologies": [{"className": "devicon-arduino-plain-wordmark colored"}],"since": 2026,"type": "embedded","active": true},
+        {"name": "OpenTag-nRF52811","description": "Firmware cenovek OpenTag pro nRF52811 přijímá data z brány a zobrazuje obsah.","state": {"url": "https://github.com/ondrahladik/OpenTag-nRF52811","label": "OPENSOURCE","iconClass": "devicon-github-original"},"technologies": [{"className": "devicon-c-plain-wordmark colored"},{"className": "devicon-cplusplus-plain-wordmark colored"}],"since": 2026,"type": "embedded","active": true},
         {"name": "cw-qso-simulator","description": "Simulace skutečného CW (morse) spojení mezi dvěma radioamatérskými stanicemi.","state": {"url": "https://github.com/ondrahladik/cw-qso-simulator","label": "OPENSOURCE","iconClass": "devicon-github-original"},"technologies": [{"className": "devicon-arduino-plain-wordmark colored"}],"since": 2026,"type": "embedded","active": true},
         {"name": "Nano-Barometer","description": "Jednoduchý digitální barometr se senzorem BMP280 pro Arduino Nano.","state": {"url": "https://github.com/ondrahladik/Nano-Barometer","label": "OPENSOURCE","iconClass": "devicon-github-original"},"technologies": [{"className": "devicon-arduino-plain-wordmark colored"}],"since": 2026,"type": "embedded","active": true},
         {"name": "WX-Display","description": "ESP8266 displej pro zobrazení dat z WX stanic pomocí MQTT.","state": {"url": "https://github.com/ondrahladik/WX-Display","label": "OPENSOURCE","iconClass": "devicon-github-original"},"technologies": [{"className": "devicon-arduino-plain-wordmark colored"}],"since": 2026,"type": "embedded","active": true},
