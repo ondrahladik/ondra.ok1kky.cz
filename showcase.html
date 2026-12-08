@@ -83,9 +83,39 @@
         document.querySelectorAll('[data-global="last-update"]').forEach(function (element) {
           element.textContent = `updated: ${config.global.lastUpdate}`;
         });
+        if (!Array.isArray(config.showcase)) throw new Error('config.json showcase must be an array');
+
+        const showcaseGrid = document.getElementById('showcase-grid');
+        config.showcase.forEach(function (item) {
+          const card = document.createElement('a');
+          card.className = 'portfolio-card';
+          card.href = item.href;
+          card.target = '_blank';
+          card.rel = 'noopener noreferrer';
+
+          const image = document.createElement('img');
+          image.src = item.image;
+          image.alt = item.alt;
+          image.loading = 'lazy';
+
+          const caption = document.createElement('span');
+          caption.className = 'portfolio-caption';
+
+          const name = document.createElement('span');
+          name.className = 'portfolio-name';
+          name.textContent = item.name;
+
+          const type = document.createElement('span');
+          type.className = 'portfolio-type';
+          type.textContent = item.type;
+
+          caption.append(name, type);
+          card.append(image, caption);
+          showcaseGrid.appendChild(card);
+        });
       })
       .catch(function (error) {
-        console.error('Unable to load global configuration:', error);
+        console.error('Unable to load page configuration:', error);
       });
   </script>
 
@@ -94,71 +124,7 @@
       <p class="text-slate-400 text-base">Ukázky webových projektů. Kliknutím na náhled otevřete příslušný web.</p>
     </div>
 
-    <div class="portfolio-grid">
-      <a class="portfolio-card" href="https://opentag.cz" target="_blank" rel="noopener noreferrer">
-        <img src="assets/img/showcase/opentag.cz.png" alt="Náhled webu opentag.cz" loading="lazy">
-        <span class="portfolio-caption">
-          <span class="portfolio-name">opentag.cz</span>
-          <span class="portfolio-type">Otevřená platforma pro správu e-paperů</span>
-        </span>
-      </a>
-
-      <a class="portfolio-card" href="https://www.csolpardubice.cz" target="_blank" rel="noopener noreferrer">
-        <img src="assets/img/showcase/csolpardubice.cz.png" alt="Náhled webu Jednoty ČsOL Pardubice" loading="lazy">
-        <span class="portfolio-caption">
-          <span class="portfolio-name">csolpardubice.cz</span>
-          <span class="portfolio-type">Webová prezentace</span>
-        </span>
-      </a>
-
-      <a class="portfolio-card" href="https://bp-mont.cz" target="_blank" rel="noopener noreferrer">
-        <img src="assets/img/showcase/bp-mont.cz.png" alt="Náhled webu BP-MONT" loading="lazy">
-        <span class="portfolio-caption">
-          <span class="portfolio-name">bp-mont.cz</span>
-          <span class="portfolio-type">Webová prezentace</span>
-        </span>
-      </a>
-
-      <a class="portfolio-card" href="https://wxmet.cz" target="_blank" rel="noopener noreferrer">
-        <img src="assets/img/showcase/wxmet.cz.png" alt="Náhled platformy WXMET" loading="lazy">
-        <span class="portfolio-caption">
-          <span class="portfolio-name">wxmet.cz</span>
-          <span class="portfolio-type">Počasí a meteorologická data</span>
-        </span>
-      </a>
-
-      <a class="portfolio-card" href="https://ukuliska.cz" target="_blank" rel="noopener noreferrer">
-        <img src="assets/img/showcase/ukuliska.cz.png" alt="Náhled webu Ubytování U Kuliška" loading="lazy">
-        <span class="portfolio-caption">
-          <span class="portfolio-name">ukuliska.cz</span>
-          <span class="portfolio-type">Ubytování v Krkonoších</span>
-        </span>
-      </a>
-
-      <a class="portfolio-card" href="https://kpvh98.cz" target="_blank" rel="noopener noreferrer">
-        <img src="assets/img/showcase/kpvh98.cz.png" alt="Náhled webu Klubu přátel vojenské historie 98" loading="lazy">
-        <span class="portfolio-caption">
-          <span class="portfolio-name">kpvh98.cz</span>
-          <span class="portfolio-type">Web spolku</span>
-        </span>
-      </a>
-
-      <a class="portfolio-card" href="https://amaradio.eu" target="_blank" rel="noopener noreferrer">
-        <img src="assets/img/showcase/amaradio.eu.png" alt="Náhled webu AmaRadio.eu" loading="lazy">
-        <span class="portfolio-caption">
-          <span class="portfolio-name">amaradio.eu</span>
-          <span class="portfolio-type">Nástroje pro radioamatéry</span>
-        </span>
-      </a>
-
-      <a class="portfolio-card" href="https://www.ok1kky.cz" target="_blank" rel="noopener noreferrer">
-        <img src="assets/img/showcase/ok1kky.cz.png" alt="Náhled webu klubové stanice OK1KKY" loading="lazy">
-        <span class="portfolio-caption">
-          <span class="portfolio-name">ok1kky.cz</span>
-          <span class="portfolio-type">Web klubové stanice</span>
-        </span>
-      </a>
-    </div>
+    <div class="portfolio-grid" id="showcase-grid"></div>
   </main>
 
   <footer class="mt-auto text-xs text-slate-500 px-6 py-8 border-t border-slate-800 text-center">

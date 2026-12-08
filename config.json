@@ -57,5 +57,15 @@
         {"name": "APRS-WX-Station","description": "ESP8266 WX stanice s odesíláním dat do APRS-IS, MQTT a databáze přes HTTP GET.","state": {"url": "https://github.com/ondrahladik/APRS-WX-Station","label": "OPENSOURCE","iconClass": "devicon-github-original"},"technologies": [{"className": "devicon-arduino-plain-wordmark colored"}],"since": 2024,"type": "embedded","active": true}
       ]
     }
+  ],
+  "showcase": [
+    {"href": "https://opentag.cz", "image": "assets/img/showcase/opentag.cz.png", "alt": "Náhled webu opentag.cz", "name": "opentag.cz", "type": "Otevřená platforma pro správu e-paperů"},
+    {"href": "https://www.csolpardubice.cz", "image": "assets/img/showcase/csolpardubice.cz.png", "alt": "Náhled webu Jednoty ČsOL Pardubice", "name": "csolpardubice.cz", "type": "Webová prezentace"},
+    {"href": "https://bp-mont.cz", "image": "assets/img/showcase/bp-mont.cz.png", "alt": "Náhled webu BP-MONT", "name": "bp-mont.cz", "type": "Webová prezentace"},
+    {"href": "https://wxmet.cz", "image": "assets/img/showcase/wxmet.cz.png", "alt": "Náhled platformy WXMET", "name": "wxmet.cz", "type": "Počasí a meteorologická data"},
+    {"href": "https://ukuliska.cz", "image": "assets/img/showcase/ukuliska.cz.png", "alt": "Náhled webu Ubytování U Kuliška", "name": "ukuliska.cz", "type": "Ubytování v Krkonoších"},
+    {"href": "https://kpvh98.cz", "image": "assets/img/showcase/kpvh98.cz.png", "alt": "Náhled webu Klubu přátel vojenské historie 98", "name": "kpvh98.cz", "type": "Web spolku"},
+    {"href": "https://amaradio.eu", "image": "assets/img/showcase/amaradio.eu.png", "alt": "Náhled webu AmaRadio.eu", "name": "amaradio.eu", "type": "Nástroje pro radioamatéry"},
+    {"href": "https://www.ok1kky.cz", "image": "assets/img/showcase/ok1kky.cz.png", "alt": "Náhled webu klubové stanice OK1KKY", "name": "ok1kky.cz", "type": "Web klubové stanice"}
   ]
 }
